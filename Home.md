@@ -1,4 +1,4 @@
-# Task 1
+# Task 1: Deploy FortiGate VM
   
 For the first task we simply deployed the azure template with the following fields:
   
@@ -10,7 +10,7 @@ For the first task we simply deployed the azure template with the following fiel
 
 Now our Fortigate infrastructure has been successfully deployed
   
-# Task 2
+# Task 2: Deploy Ubuntu Linux 20.04 LTS VM
   
 Now we deployed a fresh ubuntu server 20.04 lts vm onto the protected subnet which is FGT01-vnet-2.
   
@@ -22,6 +22,16 @@ Now we deployed a fresh ubuntu server 20.04 lts vm onto the protected subnet whi
   
 With the settings above we have successfully deployed our protected vm inside of the protected subnet
 
+# Task 3: Verify connectivity
+  
+Now that our infrastructure is set up we need to test connectivity. To start we can now access the web gui and utilize the fortigate terminal as shown below.
+  
+![image](https://github.com/user-attachments/assets/b2436832-b83e-4dc9-b4f4-66ed0f0257f7)
+  
+
+  
+
+  
 
   
   
