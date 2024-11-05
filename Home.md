@@ -36,6 +36,15 @@ As you can see above our pings were successful to both interfaces.
   
 And finally from the image above you can see that we were able to successfully ssh onto the protected vm
   
+# Task 5: Perform Connectivity Tests and document results
+  
+The first part of this task requires us to ping the FortiGate interfaces and the external address, 8.8.8.8, from the ubuntu machine that we have just accessed. The two Fortigate interfaces are at ```172.16.8.4``` (external) and ```172.16.8.68``` (internal)
+  
+
+  
+
+
+  
 
   
 
