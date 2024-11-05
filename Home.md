@@ -40,6 +40,14 @@ And finally from the image above you can see that we were able to successfully s
   
 The first part of this task requires us to ping the FortiGate interfaces and the external address, 8.8.8.8, from the ubuntu machine that we have just accessed. The two Fortigate interfaces are at ```172.16.8.4``` (external) and ```172.16.8.68``` (internal)
   
+![image](https://github.com/user-attachments/assets/37ece04d-2984-4087-ab07-8653b47aebfb)
+  
+From the two pings to the internal and external interfaces we can see that we were successfully able to connect to the internal interface but not the external interface.
+  
+![image](https://github.com/user-attachments/assets/11d9ec99-42b7-44bf-8ae6-2ea76375374c)
+  
+As you can see in the screenshot above we were not able to connect to any external addresses.
+  
 
   
 
