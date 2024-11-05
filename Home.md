@@ -28,6 +28,16 @@ Now that our infrastructure is set up we need to test connectivity. To start we 
   
 The Fortigate vm internal ip is: ```172.16.8.4``` and the ubuntu vm's is ```172.16.9.4```
   
+![image](https://github.com/user-attachments/assets/294a4460-11a0-4035-8c00-1531c256445b)
+  
+As you can see above our pings were successful to both interfaces.
+  
+![image](https://github.com/user-attachments/assets/1c376771-80fe-492e-9858-5cd938235e85)
+  
+And finally from the image above you can see that we were able to successfully ssh onto the protected vm
+  
+
+  
 
   
 
