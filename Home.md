@@ -24,7 +24,7 @@ With the settings above we have successfully deployed our protected vm inside of
   
 Now that our infrastructure is set up we need to test connectivity. To start we can now access the web gui and utilize the fortigate terminal as shown below.
   
-![image](https://github.com/user-attachments/assets/b2436832-b83e-4dc9-b4f4-66ed0f0257f7)
+![image](https://github.com/user-attachments/assets/206a3383-dce0-40ec-bdb7-61b055745cc0)
   
 The Fortigate vm internal ip is: ```172.16.12.4``` and the ubuntu vm's is ```172.16.9.4```
   
