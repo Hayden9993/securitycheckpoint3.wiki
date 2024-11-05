@@ -26,7 +26,7 @@ Now that our infrastructure is set up we need to test connectivity. To start we 
   
 ![image](https://github.com/user-attachments/assets/206a3383-dce0-40ec-bdb7-61b055745cc0)
   
-The Fortigate vm internal ip is: ```172.16.12.4``` and the ubuntu vm's is ```172.16.9.4```
+The Fortigate vm internal ip is: ```172.16.8.4``` and the ubuntu vm's is ```172.16.9.4```
   
 
   
